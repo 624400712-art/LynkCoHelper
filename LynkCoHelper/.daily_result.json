@@ -1,17 +1,17 @@
 {
-  "date": "2026-11-30",
-  "time": "08:01",
-  "markdown": "### ✅ 签到成功\n- 本次奖励能量体：**+1**\n- 连续签到：**301 天**\n- 签到卡剩余：**7 张**\n\n### 🔗 分享任务\n- 状态：**上报成功**\n\n### ⚡ 能量体变化\n- 1073 → **1076** （+3）\n\n### 💰 积分变化\n- 753 → **758** （+5）",
+  "date": "2026-12-01",
+  "time": "18:15",
+  "markdown": "### ✅ 签到成功\n- 本次奖励能量体：**+2**\n- 连续签到：**302 天**\n- 签到卡剩余：**7 张**\n\n### 🔗 分享任务\n- 状态：**上报成功**\n- 分享文章：暗夜行者，07GT黑武士Max版\n\n### ⚡ 能量体变化\n- 1076 → **1080** （+4）\n\n### 💰 积分变化\n- 758 → **763** （+5）",
   "already_signed": false,
   "sign_success": true,
   "sign_message": "操作成功",
-  "sign_reward": 1,
-  "continue_days": 301,
+  "sign_reward": 2,
+  "continue_days": 302,
   "sign_card": 7,
   "share_ok": true,
-  "share_title": "",
-  "energy_before": "1073",
-  "energy_after": "1076",
-  "points_before": "753",
-  "points_after": "758"
+  "share_title": "暗夜行者，07GT黑武士Max版",
+  "energy_before": "1076",
+  "energy_after": "1080",
+  "points_before": "758",
+  "points_after": "763"
 }
