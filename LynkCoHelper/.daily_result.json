@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-01",
-  "time": "18:21",
-  "markdown": "### ℹ️ 签到\n- 今日已签到，无需重复签到\n- 连续签到：**302 天**\n- 签到卡剩余：**7 张**\n\n### 🔗 分享任务\n- 状态：**上报成功**\n- 分享文章：领克10emp高速驾驶感受分享\n\n### ⚡ 能量体变化\n- 1080 → **1080** （无变化）\n\n### 💰 积分变化\n- 763 → **763** （无变化）",
-  "already_signed": true,
-  "sign_success": false,
-  "sign_message": "",
-  "sign_reward": null,
-  "continue_days": 302,
+  "date": "2026-12-02",
+  "time": "08:01",
+  "markdown": "### ✅ 签到成功\n- 本次奖励能量体：**+1**\n- 连续签到：**303 天**\n- 签到卡剩余：**7 张**\n\n### 🔗 分享任务\n- 状态：**上报成功**\n\n### ⚡ 能量体变化\n- 1080 → **1083** （+3）\n\n### 💰 积分变化\n- 763 → **768** （+5）",
+  "already_signed": false,
+  "sign_success": true,
+  "sign_message": "操作成功",
+  "sign_reward": 1,
+  "continue_days": 303,
   "sign_card": 7,
   "share_ok": true,
-  "share_title": "领克10emp高速驾驶感受分享",
+  "share_title": "",
   "energy_before": "1080",
-  "energy_after": "1080",
+  "energy_after": "1083",
   "points_before": "763",
-  "points_after": "763"
+  "points_after": "768"
 }
