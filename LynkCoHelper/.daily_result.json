@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "time": "08:01",
-  "markdown": "### ✅ 签到成功\n- 本次奖励能量体：**+1**\n- 连续签到：**334 天**\n- 签到卡剩余：**1 张**\n\n### 🔗 分享任务\n- 状态：**上报成功**\n\n### ⚡ 能量体变化\n- 1138 → **1141** （+3）\n\n### 💰 积分变化\n- 843 → **848** （+5）",
+  "markdown": "### ✅ 签到成功\n- 本次奖励能量体：**+1**\n- 连续签到：**335 天**\n- 签到卡剩余：**1 张**\n\n### 🔗 分享任务\n- 状态：**上报成功**\n- 分享文章：洗干净的领克 07，颜值直接拉满\n\n### ⚡ 能量体变化\n- 1141 → **1144** （+3）\n\n### 💰 积分变化\n- 848 → **853** （+5）",
   "already_signed": false,
   "sign_success": true,
   "sign_message": "操作成功",
   "sign_reward": 1,
-  "continue_days": 334,
+  "continue_days": 335,
   "sign_card": 1,
   "share_ok": true,
-  "share_title": "",
-  "energy_before": "1138",
-  "energy_after": "1141",
-  "points_before": "843",
-  "points_after": "848"
+  "share_title": "洗干净的领克 07，颜值直接拉满",
+  "energy_before": "1141",
+  "energy_after": "1144",
+  "points_before": "848",
+  "points_after": "853"
 }
