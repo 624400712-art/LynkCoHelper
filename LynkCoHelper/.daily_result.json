@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "time": "08:01",
-  "markdown": "### ✅ 签到成功\n- 本次奖励能量体：**+1**\n- 连续签到：**344 天**\n- 签到卡剩余：**4 张**\n\n### 🔗 分享任务\n- 状态：**失败**（简化两步法失败: Expecting value: line 1 column 1 (char 0)）\n\n### ⚡ 能量体变化\n- 1165 → **1166** （+1）\n\n### 💰 积分变化\n- 883 → **883** （无变化）",
+  "markdown": "### ✅ 签到成功\n- 本次奖励能量体：**+2**\n- 连续签到：**345 天**\n- 签到卡剩余：**4 张**\n\n### 🔗 分享任务\n- 状态：**失败**（简化两步法失败: Expecting value: line 1 column 1 (char 0)）\n\n### ⚡ 能量体变化\n- 1166 → **1168** （+2）\n\n### 💰 积分变化\n- 883 → **883** （无变化）",
   "already_signed": false,
   "sign_success": true,
   "sign_message": "操作成功",
-  "sign_reward": 1,
-  "continue_days": 344,
+  "sign_reward": 2,
+  "continue_days": 345,
   "sign_card": 4,
   "share_ok": false,
   "share_title": "",
-  "energy_before": "1165",
-  "energy_after": "1166",
+  "energy_before": "1166",
+  "energy_after": "1168",
   "points_before": "883",
   "points_after": "883"
 }
